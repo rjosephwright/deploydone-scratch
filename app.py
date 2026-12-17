@@ -155,7 +155,7 @@ def main() -> None:
     signal.signal(signal.SIGINT, handle_signal)
     signal.signal(signal.SIGTERM, handle_signal)
 
-    sys.stdout.write(f"deploydone-python listening on :{port}\n")
+    sys.stdout.write(f"deploydone-python listening on port {port}\n")
     sys.stdout.flush()
     try:
         server.serve_forever()
