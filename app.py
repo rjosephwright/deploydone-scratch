@@ -58,7 +58,7 @@ class Handler(BaseHTTPRequestHandler):
             self.write_json(
                 200,
                 {
-                    "app": "deploydone-python",
+                    "app": "deploydone-python-test",
                     "endpoints": ["/healthz", "/readyz", "/values/{key}"],
                 },
             )
